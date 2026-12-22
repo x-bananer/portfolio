@@ -90,9 +90,17 @@
 		transform: scale(1.15);
 	}
 
-	@include respond-to(tablet-to-desktop) {
-		display: none;
-	}
 }
 
 
+
+.media__details {
+	@include paragraph-p2;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.media__role {
+	color: $color-gray-500;
+}

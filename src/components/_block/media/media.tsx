@@ -8,11 +8,13 @@ interface MediaProps {
 	number?: string | number;
 	title?: string;
 	description?: string;
+	role?: string;
+	technologies?: string;
 	link?: string;
 	isReversed?: boolean;
 }
 
-const Media = ({ number, title, description, image, link, isReversed = false }: MediaProps) => {
+const Media = ({ number, title, description, role, technologies, image, link, isReversed = false }: MediaProps) => {
 	const formattedIndex = useMemo(() => {
 		if (!number) {
 			return ''
@@ -56,6 +58,12 @@ const Media = ({ number, title, description, image, link, isReversed = false }: 
 								))}
 							</div>
 						}
+						{(role || technologies) && (
+							<div className={styles["media__details"]}>
+								{role && <p className={styles["media__role"]}>{role}</p>}
+								{technologies && <p>{technologies}</p>}
+							</div>
+						)}
 						{link &&
 							<a href={link} target="_blank" className={styles["media__link"]}>
 								<FiExternalLink size={20} />

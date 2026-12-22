@@ -37,7 +37,8 @@
 .plate__title {
 	@include heading-h5;
 	font-weight: 700;
-	white-space: nowrap;
+	white-space: normal;
+	overflow-wrap: anywhere;
 }
 
 .plate__icon + .plate__title {

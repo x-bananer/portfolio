@@ -6,13 +6,14 @@ interface PlateWideProps {
 	description?: string;
 	startDate?: string;
 	endDate?: string;
+	isInteractive?: boolean;
 }
 
-const PlateWide = ({ image, title, description, startDate, endDate }: PlateWideProps) => {
+const PlateWide = ({ image, title, description, startDate, endDate, isInteractive = false }: PlateWideProps) => {
 	const period = startDate || endDate ? startDate + " – " + endDate : null;
 
 	return (
-		<div className={styles["plate-wide"]}>
+		<div className={`${styles["plate-wide"]} ${isInteractive ? styles["plate-wide--interactive"] : ""}`}>
 			<div className={styles["plate-wide__header"]}>
 				<div className={styles["plate-wide__media"]}>
                     {image &&

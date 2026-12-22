@@ -59,6 +59,10 @@
 	}
 }
 
+.skills__item--wide {
+	grid-column: span 2;
+}
+
 .skills__section + .skills__section {
 	margin-top: 60px;
 

@@ -4,14 +4,14 @@ import about from "../../assets/images/about.png";
 
 const About = () => {
 	const DESCRIPTION = `
-	Meet ✦me✦! Fun fact: I wasn't even supposed to become a software developer. I studied journalism, got curious about technology while writing an article about Elon Musk, and fell down the rabbit hole. Looking back, that turned out to be a surprisingly good accident.
+	Meet ✦me✦! Fun fact: I wasn't even supposed to become a software developer. I studied journalism, got curious about technology while writing an article about OpenAI, and fell down the rabbit hole. Looking back, that turned out to be a surprisingly good accident.
 	\n
 	These days I live in Finland, study ICT, play badminton, occasionally go climbing (despite being afraid of heights), and read far too many psychology books. I also love travelling, learning new things, and – my guilty pleasure – painting by numbers.
 	\n
 	Oh, and I'm an incredibly picky eater.
 	`;
 
-	const QUOTE = "Make it work. Make it right. Make it fast.";
+	const QUOTE = "Make it run, make it right, make it fast.";
 
 	return (
 		<div className={styles["about"]}>
@@ -39,9 +39,9 @@ const About = () => {
 						<p className={styles["about__quote-label"]}>
 							A stylish quote for an epic ending:
 						</p>
-						<p className={styles["about__quote-text"]}>"{QUOTE}"</p>
+						<p className={styles["about__quote-text"]}>“{QUOTE}”</p>
 						<p className={styles["about__quote-author"]}>
-							- Kent Beck, pioneer of Test-Driven Development
+							— Kent Beck, pioneer of Test-Driven Development
 						</p>
 					</div>
 				</div>
